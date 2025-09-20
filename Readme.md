@@ -1,4 +1,4 @@
-# 👋 Hi I am Abubakr
+# 👋 Hi I am Qamariddin
 I'm a passionate developer, curious problem solver,I know many leangugaes that help me to create for you the website you want
 
 # 🧠 WHAt I can do
